@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Revisão de Front-End - Projeto Único</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Cabeçalho com menu (Projeto 3) -->
+  <header class="header">
+    <div class="logo">Escolha o nome do seu site</div>
+
+    <nav class="nav" id="nav">
+      <a href="#inicio">Início</a>
+      <a href="#curso">Curso Presencial</a>
+      <a href="#tecnologias">Tecnologias</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- SEÇÃO 1: Landing Page do Curso (Projeto 1) -->
+    <section id="inicio" class="hero">
+      <div class="hero-texto">
+        <h1>O Curso de Informática que Todo Jovem Precisa em 2026</h1>
+        <p>
+          Do zero ao profissional: computador, internet, segurança, documentos,
+          planilhas, apresentações e muito mais, com foco no mercado de trabalho.
+        </p>
+        <button id="btn-inscreva" class="btn-principal">
+          Quero me inscrever
+        </button>
+      </div>
+
+      <div class="hero-imagem">
+        <!-- Lazy loading na imagem principal -->
+        <img
+          src="https://via.placeholder.com/600x350?text=Curso+de+Inform%C3%A1tica"
+          alt="Imagem de um jovem usando computador"
+          loading="lazy"
+        />
+      </div>
+    </section>
+
+    <section id="curso" class="curso">
+      <div class="curso-conteudo">
+        <h2>Curso Presencial de Informática Profissionalizante</h2>
+        <p>
+          Aulas 100% presenciais, conteúdo atualizado e atividades práticas
+          pensadas para a realidade do mercado de trabalho.
+        </p>
+        <ul>
+          <li>✔ Informática básica e uso correto do Windows</li>
+          <li>✔ Internet, e-mail e segurança digital</li>
+          <li>✔ Produção de textos, planilhas e apresentações</li>
+          <li>✔ Introdução a programação e tecnologia</li>
+        </ul>
+        <p class="curso-destaque">
+          <strong>Duração:</strong> 22 meses &nbsp;|&nbsp;
+          <strong>Carga horária:</strong> 156h
+        </p>
+      </div>
+
+      <div class="curso-imagem">
+        <!-- Lazy loading em outra imagem -->
+        <img
+          src="https://via.placeholder.com/500x320?text=Sala+de+Informatica"
+          alt="Sala de informática com computadores"
+          loading="lazy"
+        />
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2: Cards “Tecnologias que mudaram o mundo” (Projeto 2) -->
+    <section id="tecnologias" class="tecnologias">
+      <h2>Tecnologias que Mudaram o Mundo</h2>
+      <p class="subtitulo">
+        Clique em “Saiba mais” e veja o impacto de cada tecnologia no nosso dia a dia.
+      </p>
+
+      <div class="cards-container">
+        <article class="card">
+          <img
+            src="https://via.placeholder.com/350x200?text=Internet"
+            alt="Imagem representando a internet"
+            loading="lazy"
+          />
+          <h3>Internet</h3>
+          <p>
+            Conectou pessoas, empresas e informações em escala global como
+            nenhuma outra tecnologia antes.
+          </p>
+          <button class="btn-secundario btn-saiba-mais" data-tech="internet">
+            Saiba mais
+          </button>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://via.placeholder.com/350x200?text=Smartphone"
+            alt="Imagem de um smartphone"
+            loading="lazy"
+          />
+          <h3>Smartphone</h3>
+          <p>
+            Colocou no bolso das pessoas um computador completo, câmera,
+            mapa, banco, agenda e muito mais.
+          </p>
+          <button class="btn-secundario btn-saiba-mais" data-tech="smartphone">
+            Saiba mais
+          </button>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://via.placeholder.com/350x200?text=Intelig%C3%AAncia+Artificial"
+            alt="Imagem representando inteligência artificial"
+            loading="lazy"
+          />
+          <h3>Inteligência Artificial</h3>
+          <p>
+            Está mudando a forma como estudamos, trabalhamos e tomamos
+            decisões, automatizando tarefas e ajudando em análises complexas.
+          </p>
+          <button class="btn-secundario btn-saiba-mais" data-tech="ia">
+            Saiba mais
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: Portfólio + Sobre Mim (Projeto 3) -->
+    <section id="portfolio" class="portfolio">
+      <div class="sobre-mim">
+        <h2>Sobre Mim</h2>
+        <p>
+          Sou estudante de Desenvolvimento de Sistemas e estou revisando
+          HTML, CSS e JavaScript criando projetos reais voltados para o
+          mercado de trabalho.
+        </p>
+        <p>
+          Este site reúne uma landing page, cards interativos e um mini
+          portfólio em um único projeto de revisão.
+        </p>
+      </div>
+
+      <div class="meus-projetos">
+        <h3>Projetos Recentes</h3>
+
+        <div class="projetos-grid">
+          <article class="projeto-card">
+            <h4>Landing Page de Curso</h4>
+            <p>
+              Página de divulgação de um curso de informática, com texto
+              persuasivo, imagem ilustrativa e botão de chamada para ação.
+            </p>
+          </article>
+
+          <article class="projeto-card">
+            <h4>Cards Interativos de Tecnologia</h4>
+            <p>
+              Seção com três cards que usam JavaScript para exibir
+              informações extras ao clicar em “Saiba mais”.
+            </p>
+          </article>
+
+          <article class="projeto-card">
+            <h4>Menu Responsivo</h4>
+            <p>
+              Menu com botão hambúrguer para telas pequenas e rolagem suave
+              entre as seções da página.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé / Contato -->
+  <footer id="contato" class="footer">
+    <h2>Contato</h2>
+    <p>
+      Tire suas dúvidas sobre o curso presencial de informática.
+    </p>
+    <p>
+      <strong>E-mail:</strong> seuemail@exemplo.com.br<br />
+      <strong>WhatsApp:</strong> (11) 99999-9999
+    </p>
+    <p class="creditos">
+      Projeto de revisão de Front-End – HTML, CSS, JavaScript e lazy loading.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
